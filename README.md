@@ -42,15 +42,15 @@ These are initial examples, not a guarantee of validated support. Actual equipme
 
 ## Technologies
 
-The initial project direction is Python-based. The following tools are planned or under consideration and may change as the team evaluates its needs:
+No programming language, framework, or technology stack has been selected or used yet. The following are candidates the team could evaluate as development begins:
 
 - **Python** for development and experimentation.
-- **pandas** and **NumPy** for data handling and numerical work.
+- **pandas** and **NumPy** for potential data handling and numerical work.
 - **scikit-learn** for potential machine-learning experiments.
 - **Matplotlib** for potential visualizations.
-- **pytest** for future automated tests.
+- **pytest** for potential automated tests.
 
-These technologies are not evidence that corresponding pipelines, models, or tests have already been built. No runtime or development dependencies are currently specified.
+These are suggestions, not adopted technologies or evidence of implemented pipelines, models, or tests. No runtime or development dependencies are currently specified.
 
 ## Repository structure
 
@@ -95,7 +95,7 @@ This is a university team project in its early stages. Contributions should be f
 2. Keep changes focused and explain their purpose.
 3. Document data sources, assumptions, and limitations. Do not commit private, sensitive, or otherwise restricted data.
 4. Add or update tests when introducing behavior, once testable components exist.
-5. Run relevant checks and describe their results in your contribution.
+5. Run relevant checks, when available, and describe their results in your contribution.
 6. Do not describe planned functionality as implemented.
 
 ## License
